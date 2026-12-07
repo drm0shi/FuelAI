@@ -1,0 +1,41 @@
+{
+  "features": [
+    "dia_semana",
+    "mes",
+    "departamento_code",
+    "combustible_code",
+    "lag_1",
+    "lag_7",
+    "media_7",
+    "feature_despacho",
+    "feature_programacion",
+    "feature_inventario",
+    "feature_historico_inventario",
+    "feature_despacho_rows",
+    "feature_programacion_rows",
+    "feature_inventario_rows",
+    "feature_historico_inventario_rows"
+  ],
+  "departments": [
+    "La Paz",
+    "Cochabamba",
+    "Santa Cruz",
+    "Oruro",
+    "Potosí",
+    "Chuquisaca",
+    "Tarija",
+    "Beni",
+    "Pando",
+    "NACIONAL"
+  ],
+  "fuels": [
+    "GASOLINA",
+    "DIESEL",
+    "GLP",
+    "GNV"
+  ],
+  "frequency": "MENSUAL",
+  "trained_at": "2026-12-06T17:53:16.079319",
+  "source": "postgresql",
+  "latest_import_id": 8
+}

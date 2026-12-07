@@ -1,0 +1,43 @@
+{
+  "model": "LightGBMRegressor",
+  "data_type": "DEMANDA_IMPORTADA_POSTGRESQL",
+  "source": "PostgreSQL · fuentes_csv_registros",
+  "rows_total": 504,
+  "rows_train": 404,
+  "rows_test": 100,
+  "split_date": "2018-10-01",
+  "series": [
+    "NACIONAL"
+  ],
+  "frequency": "MENSUAL",
+  "baseline_label": "lag-12 (mismo mes del año anterior)",
+  "fuentes_auxiliares": [],
+  "lightgbm": {
+    "MAE": 159106455.5039076,
+    "RMSE": 293677784.0635555,
+    "R2": -0.24412829212270415
+  },
+  "baseline_lag7": {
+    "MAE": 165330948.410803,
+    "RMSE": 295233235.67877793,
+    "R2": -0.25734213578940546
+  },
+  "features": [
+    "dia_semana",
+    "mes",
+    "departamento_code",
+    "combustible_code",
+    "lag_1",
+    "lag_7",
+    "media_7",
+    "feature_despacho",
+    "feature_programacion",
+    "feature_inventario",
+    "feature_historico_inventario",
+    "feature_despacho_rows",
+    "feature_programacion_rows",
+    "feature_inventario_rows",
+    "feature_historico_inventario_rows"
+  ],
+  "warning": "Las métricas son válidas para las series importadas y su cobertura. Despachos, programación e inventarios son variables auxiliares; no sustituyen la demanda objetivo."
+}

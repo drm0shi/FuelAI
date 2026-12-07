@@ -1,0 +1,20 @@
+
+# API
+fastapi>=0.162.3
+uvicorn[standard]>=0.34.2
+pydantic>=2.14.0
+
+# Data processing
+numpy>=2.3.0
+pandas>=3.0.0
+
+# Machine Learning
+scikit-learn>=1.8.0
+lightgbm>=4.6.0
+joblib>=1.5.0
+
+# Optimization
+PuLP[cbc]>=4.3.1
+
+# PostgreSQL directo: fuente de verdad para ETL y ML
+psycopg[binary]>=3.2.0

@@ -1,0 +1,117 @@
+{
+  "model": "LightGBMRegressor",
+  "data_type": "DEMANDA_IMPORTADA_POSTGRESQL",
+  "source": "PostgreSQL - fuentes_csv_registros",
+  "rows_total": 504,
+  "ambiguous_national_month_groups_excluded": 24,
+  "ambiguous_national_rows_excluded": 96,
+  "rows_train": 404,
+  "rows_test": 100,
+  "split_date": "2017-10-01",
+  "series": [
+    "NACIONAL"
+  ],
+  "series_detail": [
+    {
+      "departamento": "NACIONAL",
+      "combustible": "DIESEL",
+      "frequency": "MENSUAL",
+      "rows_raw": 264,
+      "rows_calendar": 264,
+      "first_date": "2000-01-01",
+      "last_date": "2021-12-01"
+    },
+    {
+      "departamento": "NACIONAL",
+      "combustible": "GASOLINA",
+      "frequency": "MENSUAL",
+      "rows_raw": 264,
+      "rows_calendar": 264,
+      "first_date": "2000-01-01",
+      "last_date": "2021-12-01"
+    }
+  ],
+  "frequency": "MENSUAL",
+  "baseline_label": "lag-12 (mismo mes del año anterior)",
+  "baseline_column": "lag_7",
+  "baseline_effective_lag": 12,
+  "baseline_lag7": {
+    "MAE": 23767932.845096998,
+    "RMSE": 36290196.01289372,
+    "R2": -0.8230382005283976
+  },
+  "baseline": {
+    "MAE": 23767932.845096998,
+    "RMSE": 36290196.01289372,
+    "R2": -0.8230382005283976
+  },
+  "lightgbm": {
+    "MAE": 18300649.865677368,
+    "RMSE": 27385624.832504183,
+    "R2": -0.038155597100012706
+  },
+  "per_series": [
+    {
+      "departamento": "NACIONAL",
+      "combustible": "DIESEL",
+      "rows_test": 50,
+      "lightgbm": {
+        "MAE": 17895931.78552251,
+        "RMSE": 25048000.916798417,
+        "R2": 0.12052640442699025
+      },
+      "baseline": {
+        "MAE": 22700679.751954004,
+        "RMSE": 33980071.13471219,
+        "R2": -0.6185466885091857
+      }
+    },
+    {
+      "departamento": "NACIONAL",
+      "combustible": "GASOLINA",
+      "rows_test": 50,
+      "lightgbm": {
+        "MAE": 18705367.945832226,
+        "RMSE": 29538831.138103716,
+        "R2": -0.2458428172340843
+      },
+      "baseline": {
+        "MAE": 24835185.93824,
+        "RMSE": 38461817.67660486,
+        "R2": -1.1122058933958732
+      }
+    }
+  ],
+  "fuentes_auxiliares": [],
+  "auxiliary_rows": 10,
+  "auxiliary_matched_rows": 0,
+  "auxiliary_alignment_status": "SIN_COINCIDENCIA_TEMPORAL_O_GEOGRAFICA",
+  "metric_definitions": {
+    "MAE": "Promedio del error absoluto; menor es mejor y se expresa en la unidad de demanda.",
+    "RMSE": "Raíz del error cuadrático medio; penaliza más los errores grandes; menor es mejor.",
+    "R2": "Coeficiente de determinación; 1 es perfecto, 0 equivale a predecir la media y negativo es peor que esa referencia."
+  },
+  "metric_unit_note": "MAE y RMSE se expresan en las unidades originales de DEMANDA. No comparar métricas agregadas entre combustibles si sus unidades difieren.",
+  "features": [
+    "dia_semana",
+    "mes",
+    "departamento_code",
+    "combustible_code",
+    "lag_1",
+    "lag_7",
+    "media_7",
+    "feature_despacho",
+    "feature_programacion",
+    "feature_inventario",
+    "feature_historico_inventario",
+    "feature_despacho_rows",
+    "feature_programacion_rows",
+    "feature_inventario_rows",
+    "feature_historico_inventario_rows"
+  ],
+  "evaluation_notes": [
+    "R² negativo: el modelo no supera la referencia de predecir la media del conjunto de prueba.",
+    "Hay registros auxiliares importados, pero ninguno coincide en fecha, departamento y combustible con DEMANDA; no se utilizaron como variables predictoras."
+  ],
+  "warning": "Las métricas corresponden únicamente a las series importadas y al corte temporal indicado. Las fuentes auxiliares solo se usan cuando coinciden en periodo, departamento y combustible. Despachos, programación e inventarios no sustituyen la demanda objetivo. R² negativo: el modelo no supera la referencia de predecir la media del conjunto de prueba. Hay registros auxiliares importados, pero ninguno coincide en fecha, departamento y combustible con DEMANDA; no se utilizaron como variables predictoras."
+}

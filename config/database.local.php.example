@@ -1,0 +1,9 @@
+<?php
+// Copia este archivo como database.local.php y coloca tu clave local de PostgreSQL.
+return [
+    'host' => '127.0.0.1',
+    'port' => '5432',
+    'database' => 'fuelai_db',
+    'username' => 'postgres',
+    'password' => 'ESCRIBE_AQUI_TU_CLAVE_LOCAL',
+];

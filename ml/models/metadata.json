@@ -1,0 +1,63 @@
+{
+  "features": [
+    "dia_semana",
+    "mes",
+    "departamento_code",
+    "combustible_code",
+    "lag_1",
+    "lag_7",
+    "media_7",
+    "feature_despacho",
+    "feature_programacion",
+    "feature_inventario",
+    "feature_historico_inventario",
+    "feature_despacho_rows",
+    "feature_programacion_rows",
+    "feature_inventario_rows",
+    "feature_historico_inventario_rows"
+  ],
+  "departments": [
+    "La Paz",
+    "Cochabamba",
+    "Santa Cruz",
+    "Oruro",
+    "Potosí",
+    "Chuquisaca",
+    "Tarija",
+    "Beni",
+    "Pando",
+    "NACIONAL"
+  ],
+  "fuels": [
+    "GASOLINA",
+    "DIESEL",
+    "GLP",
+    "GNV"
+  ],
+  "frequency": "MENSUAL",
+  "trained_at": "2026-12-07T02:23:39.264759",
+  "source": "postgresql",
+  "trainer_version": "fuelai-ml-2026.12.07.1",
+  "latest_import_id": 7,
+  "baseline_label": "lag-12 (mismo mes del año anterior)",
+  "series_detail": [
+    {
+      "departamento": "NACIONAL",
+      "combustible": "DIESEL",
+      "frequency": "MENSUAL",
+      "rows_raw": 264,
+      "rows_calendar": 264,
+      "first_date": "2000-01-01",
+      "last_date": "2021-12-01"
+    },
+    {
+      "departamento": "NACIONAL",
+      "combustible": "GASOLINA",
+      "frequency": "MENSUAL",
+      "rows_raw": 264,
+      "rows_calendar": 264,
+      "first_date": "2000-01-01",
+      "last_date": "2021-12-01"
+    }
+  ]
+}

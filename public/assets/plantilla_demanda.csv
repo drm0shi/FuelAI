@@ -1,0 +1,2 @@
+fecha,departamento,combustible,demanda,codigo_estacion,nombre_estacion,municipio,unidad,latitud,longitud,capacidad_7d
+2026-11-01,La Paz,GASOLINA,1250,LPZ-001,Estacion ejemplo,La Paz,L,-16.5000,-68.1500,10000
